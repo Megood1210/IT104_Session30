@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "minh thu",
+      "email": "minhthu@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 2,
+      "name": "xuân vinh",
+      "email": "xuanvinh@gmail.com",
+      "age": 19
+    },
+    {
+      "id": 3,
+      "name": "nguyễn văn a",
+      "email": "vana@gmail.com",
+      "age": 18
+    },
+    {
+      "id": 4,
+      "name": "vân",
+      "email": "van@gmail.com",
+      "age": 19
+    },
+    {
+      "id": 5,
+      "name": "lan ngọc",
+      "email": "ngoc@gmail.com",
+      "age": 20
+    }
+  ],
+  "jobs": [
+    {
+      "id": 1,
+      "name": "Quét nhà",
+      "status": false
+    },
+    {
+      "id": 2,
+      "name": "Giặt quần áo",
+      "status": true
+    },
+    {
+      "id": 3,
+      "name": "Nấu cơm",
+      "status": false
+    },
+    {
+      "name": "Học bài",
+      "status": false,
+      "id": 4
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
